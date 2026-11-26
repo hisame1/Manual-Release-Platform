@@ -906,7 +906,7 @@
   "t_0905": "Donanım Yükseltmesini nasıl yapacağınızdan emin değilseniz, önce bu videoyu izleyebilirsiniz:",
   "t_0906": "7.3.1 Neden Yazılım Yükseltmesi Yapılmalı",
   "t_0907": "Birçok sorun eski yazılım sürümlerinden kaynaklandığından, en yaygın çözüm şudur: önce fabrika ayarlarını geri yükleyin, ardından yazılımı en son sürüme güncelleyin, sorun çözülecektir.",
-  "html_0908": "\n<strong>Not:</strong> Bilgisayarınızda ADB kurulum ortamı yoksa, sıkıştırılmış paketi indirin, APK dosyasını paketle birlikte çıkarın, ardından kök dizinde cmd açarak devam edin.<br/>\n<a class=\"download-btn\" href=\"#\" style=\"display: inline-block; margin-top: 2px; padding: 4px 14px; font-size: 13px; font-style: normal;\" target=\"_blank\">İndir (ADB Ortamı)</a>\n",
+  "html_0908": "<strong>Not:</strong> Bilgisayarınızda ADB kurulum ortamı yoksa, sıkıştırılmış paketi indirin, APK dosyasını paketle birlikte çıkarın, ardından kök dizinde cmd açarak devam edin.",
   "t_0909": "Huge",
   "t_0910": "Ürün Kullanım Kılavuzu",
   "html_0911": "Araç Bağlantı Kutusu<br/>(CCB)",
@@ -921,7 +921,7 @@
   "t_0920": "4. Sorun Giderme / SSS",
   "html_0921": "\n<strong style=\"color: var(--primary-color);\">Bölüm Özeti:</strong> Bu bölüm, yaygın sorunlar için sorun giderme çözümleri sunar. Bölüm 4.1 genel bir ipucu sunar — fabrika ayarlarını geri yüklemek çoğu sorunu çözer. Bölüm 4.2'den 4.9'a kadar belirli sorunları ele alır: Bağlantı Hataları, Beklenmeyen Bağlantı Kopmaları, Kurulum Hatası, Ekran Donması, Düşük Ses Kalitesi, Müzik/Ses Sorunları, GPS konumlandırma hatalı ve Sorun Bildirimi.\n            ",
   "t_0922": "4.1 İpucu",
-  "html_0923": "\n<strong style=\"font-style: italic;\">Not:</strong> <span style=\"font-style: italic;\">Yükseltme yapmanız gerekiyorsa, lütfen aşağıdaki eğitimlere başvurun:</span><br/>\n                1. Telefon yükseltme donanım eğitimi: <a class=\"download-btn\" href=\"https://drive.google.com/file/d/13sk25-VLWq8avO-q0BvvLEIw7mVk8YEb/view?usp=drive_link\" style=\"padding: 4px 14px; font-size: 13px; display: inline-block;\" target=\"_blank\">İndir</a><br/>\n                2. Hata ayıklama sayfası yükseltme eğitimi: <a class=\"download-btn\" href=\"https://drive.google.com/file/d/1s_YMdoyU3ZoPWEljBGIGQhFKMPT5wfHf/view?usp=drive_link\" style=\"padding: 4px 14px; font-size: 13px; display: inline-block;\" target=\"_blank\">İndir</a>\n",
+  "html_0923": "<strong style=\"font-style: italic;\">Not:</strong> <span style=\"font-style: italic;\">Yükseltme yapmanız gerekiyorsa, lütfen aşağıdaki eğitimlere başvurun:</span>",
   "t_0924": "4.2 Bağlantı Hataları",
   "html_0925": "\n<strong>Not:</strong> Yukarıdaki yöntemler başarısız olursa, lütfen satış sonrası servisle iletişime geçin.\n            ",
   "t_0926": "4.3 Beklenmeyen Bağlantı Kopmaları",
@@ -950,7 +950,7 @@
   "t_0949": "Yöntem 2: USB Sürücü Kurulumu",
   "t_0950": "⚠️ Flash Sürücü Kurulum Sorun Giderme",
   "t_0951": "7.2 Donanım Yükseltme",
-  "html_0952": "\n<strong>Not:</strong> Bu sürüm 21 Ağustos 2025 tarihine kadar geçerlidir. Bu tarihten önce donanım satın alan müşterilerin bu yükseltme paketini kullanmaları önerilir.\n            ",
+  "html_0952": "\n<strong>Not:</strong> Bu sürüm 4 Eylül 2026 tarihine kadar geçerlidir. Bu tarihten önce donanım satın alan müşterilerin bu yükseltme paketini kullanmaları önerilir.\n            ",
   "t_0953": "7.3 Yazılım Güncellemesi",
   "t_0954": "7.3.2 Yazılım Yükseltmesi Nasıl Yapılır",
   "t_0955": "Yöntem 1: USB Sürücü Yükseltme",
@@ -1002,5 +1002,7 @@
   "js_generating": "⏳ Oluşturuluyor...",
   "js_update_logs_open": "Güncelleme Günlükleri ve Geçmiş Sürümler >>",
   "js_update_logs_close": "Güncelleme Günlükleri ve Geçmiş Sürümler <<",
-  "page_title": "Satış Sonrası Kılavuzu"
+  "page_title": "Satış Sonrası Kılavuzu",
+  "t_1001": "Telefon yükseltme donanım eğitimi:",
+  "t_1002": "Hata ayıklama sayfası yükseltme eğitimi:"
 }

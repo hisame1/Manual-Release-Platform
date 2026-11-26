@@ -906,7 +906,7 @@
   "t_0905": "Si no está seguro de cómo realizar la Actualización de Hardware, puede ver este video primero:",
   "t_0906": "7.3.1 Por Qué Realizar una Actualización de Software",
   "t_0907": "Debido a que muchos problemas provienen de versiones de software desactualizadas, la solución más común es: primero restaurar la configuración de fábrica, luego actualizar el software a la última versión, y el problema se resolverá.",
-  "html_0908": "\n<strong>Nota:</strong> Si su computadora no tiene un entorno de instalación ADB, descargue el paquete comprimido, extraiga el archivo APK junto con el paquete, luego abra cmd en el directorio raíz para continuar.<br/>\n<a class=\"download-btn\" href=\"#\" style=\"display: inline-block; margin-top: 2px; padding: 4px 14px; font-size: 13px; font-style: normal;\" target=\"_blank\">Descargar (Entorno ADB)</a>\n",
+  "html_0908": "<strong>Nota:</strong> Si su computadora no tiene un entorno de instalación ADB, descargue el paquete comprimido, extraiga el archivo APK junto con el paquete, luego abra cmd en el directorio raíz para continuar.",
   "t_0909": "Huge",
   "t_0910": "Manual del Usuario del Producto",
   "html_0911": "Caja de Conexión para Coche<br/>(CCB)",
@@ -921,7 +921,7 @@
   "t_0920": "4. Solución de Problemas / Preguntas Frecuentes",
   "html_0921": "\n<strong style=\"color: var(--primary-color);\">Resumen del Capítulo:</strong> Este capítulo proporciona soluciones para problemas comunes. La Sección 4.1 ofrece un consejo general: restaurar la configuración de fábrica resuelve la mayoría de los problemas. Las Secciones 4.2 a 4.9 abordan problemas específicos: Fallos de Conexión, Desconexiones Inesperadas, Fallo de Instalación, Pantalla Congelada, Mala Calidad de Sonido, Problemas de Música/Audio, El GPS es impreciso e Informe de Problemas.\n            ",
   "t_0922": "4.1 Consejo",
-  "html_0923": "\n<strong style=\"font-style: italic;\">Nota:</strong> <span style=\"font-style: italic;\">Si necesita realizar una actualización, consulte los siguientes tutoriales:</span><br/>\n                1. Tutorial de actualización de hardware por teléfono: <a class=\"download-btn\" href=\"https://drive.google.com/file/d/13sk25-VLWq8avO-q0BvvLEIw7mVk8YEb/view?usp=drive_link\" style=\"padding: 4px 14px; font-size: 13px; display: inline-block;\" target=\"_blank\">Descargar</a><br/>\n                2. Tutorial de actualización por página de depuración: <a class=\"download-btn\" href=\"https://drive.google.com/file/d/1s_YMdoyU3ZoPWEljBGIGQhFKMPT5wfHf/view?usp=drive_link\" style=\"padding: 4px 14px; font-size: 13px; display: inline-block;\" target=\"_blank\">Descargar</a>\n",
+  "html_0923": "<strong style=\"font-style: italic;\">Nota:</strong> <span style=\"font-style: italic;\">Si necesita realizar una actualización, consulte los siguientes tutoriales:</span>",
   "t_0924": "4.2 Fallos de Conexión",
   "html_0925": "\n<strong>Nota:</strong> Si los métodos anteriores fallan, comuníquese con el servicio posventa.\n            ",
   "t_0926": "4.3 Desconexiones Inesperadas",
@@ -950,7 +950,7 @@
   "t_0949": "Método 2: Instalación por Unidad USB",
   "t_0950": "⚠️ Solución de Problemas de Instalación por Unidad Flash",
   "t_0951": "7.2 Actualización de Hardware",
-  "html_0952": "\n<strong>Nota:</strong> Esta versión es válida hasta el 21 de agosto de 2025. Se recomienda a los clientes que compraron el hardware antes de esta fecha que utilicen este paquete de actualización.\n            ",
+  "html_0952": "\n<strong>Nota:</strong> Esta versión es válida hasta el 4 de septiembre de 2026. Se recomienda a los clientes que compraron el hardware antes de esta fecha que utilicen este paquete de actualización.\n            ",
   "t_0953": "7.3 Actualización de Software",
   "t_0954": "7.3.2 Cómo Realizar una Actualización de Software",
   "t_0955": "Método 1: Actualización por Unidad USB",
@@ -1002,5 +1002,7 @@
   "js_generating": "⏳ Generando...",
   "js_update_logs_open": "Registros de Actualización y Versiones Anteriores >>",
   "js_update_logs_close": "Registros de Actualización y Versiones Anteriores <<",
-  "page_title": "Manual de Servicio Posventa"
+  "page_title": "Manual de Servicio Posventa",
+  "t_1001": "Tutorial de actualización de hardware por teléfono:",
+  "t_1002": "Tutorial de actualización por página de depuración:"
 }
