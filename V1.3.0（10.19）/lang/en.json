@@ -380,7 +380,7 @@
   "t_0379": "Installation Instruction",
   "t_0380": "Minimum IVI Required",
   "t_0381": "Notes",
-  "html_0382": "C65<br/>2023 version",
+  "html_0382": "<span class=\"ivi-label\">Software Version: </span>10.0.0.20260928115835.rc9.f7502f.user",
   "t_0383": "SHINE",
   "html_0384": "C65<br/>2024 version",
   "t_0385": "SHINE",
@@ -1004,5 +1004,12 @@
   "js_update_logs_close": "Update Logs & History Versions <<",
   "page_title": "After-Sales Manual",
   "t_1001": "Phone upgrade hardware tutorial:",
-  "t_1002": "Debug page upgrade tutorial:"
+  "t_1002": "Debug page upgrade tutorial:",
+  "t_0961": "M57-2026",
+  "html_0376": "<span class=\"ivi-label\">Vehicle System Version: </span>V2.2",
+  "html_0377": "<span class=\"ivi-label\">Software Version: </span>DFRD_M57O_MPU_V0611_20260923",
+  "html_0378": "<span class=\"ivi-label\">MCU Version: </span>DFRD_M57O_MCU_V00611_20260923",
+  "t_0962": "G59-2026",
+  "html_0381": "<span class=\"ivi-label\">Vehicle System Version: </span>V4.0.00",
+  "html_0383": "<span class=\"ivi-label\">MCU Version: </span>G59AOLK202608251"
 }

@@ -888,7 +888,7 @@
   "html_0373": "<span class=\"ivi-label\">Versione del Sistema del Veicolo: </span>V3.0.03",
   "html_0374": "<span class=\"ivi-label\">Versione del Software: </span>1.130.29.98-20251126202105",
   "html_0375": "<span class=\"ivi-label\">Versione MCU: </span>02.07.00",
-  "html_0382": "C65<br/>Versione 2023",
+  "html_0382": "<span class=\"ivi-label\">Versione del Software: </span>10.0.0.20260928115835.rc9.f7502f.user",
   "t_0383": "SHINE",
   "html_0384": "C65<br/>Versione 2024",
   "t_0385": "SHINE",
@@ -1004,5 +1004,12 @@
   "t_0847": "Mage",
   "t_0909": "Huge",
   "t_1001": "Tutorial aggiornamento hardware tramite telefono:",
-  "t_1002": "Tutorial aggiornamento tramite pagina debug:"
+  "t_1002": "Tutorial aggiornamento tramite pagina debug:",
+  "t_0961": "M57-2026",
+  "html_0376": "<span class=\"ivi-label\">Versione del Sistema del Veicolo: </span>V2.2",
+  "html_0377": "<span class=\"ivi-label\">Versione del Software: </span>DFRD_M57O_MPU_V0611_20260923",
+  "html_0378": "<span class=\"ivi-label\">Versione MCU: </span>DFRD_M57O_MCU_V00611_20260923",
+  "t_0962": "G59-2026",
+  "html_0381": "<span class=\"ivi-label\">Versione del Sistema del Veicolo: </span>V4.0.00",
+  "html_0383": "<span class=\"ivi-label\">Versione MCU: </span>G59AOLK202608251"
 }

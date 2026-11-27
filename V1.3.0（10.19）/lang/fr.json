@@ -380,7 +380,7 @@
   "t_0379": "Instruction d'installation",
   "t_0380": "IVI minimum requis",
   "t_0381": "Remarques",
-  "html_0382": "C65<br/>Version 2023",
+  "html_0382": "<span class=\"ivi-label\">Version du logiciel: </span>10.0.0.20260928115835.rc9.f7502f.user",
   "t_0383": "SHINE",
   "html_0384": "C65<br/>Version 2024",
   "t_0385": "SHINE",
@@ -1004,5 +1004,12 @@
   "js_update_logs_close": "Journaux de mise à jour et versions historiques <<",
   "page_title": "Manuel après-vente",
   "t_1001": "Tutoriel de mise à niveau matérielle par téléphone:",
-  "t_1002": "Tutoriel de mise à niveau via page de débogage:"
+  "t_1002": "Tutoriel de mise à niveau via page de débogage:",
+  "t_0961": "M57-2026",
+  "html_0376": "<span class=\"ivi-label\">Version du système véhicule: </span>V2.2",
+  "html_0377": "<span class=\"ivi-label\">Version du logiciel: </span>DFRD_M57O_MPU_V0611_20260923",
+  "html_0378": "<span class=\"ivi-label\">Version MCU: </span>DFRD_M57O_MCU_V00611_20260923",
+  "t_0962": "G59-2026",
+  "html_0381": "<span class=\"ivi-label\">Version du système véhicule: </span>V4.0.00",
+  "html_0383": "<span class=\"ivi-label\">Version MCU: </span>G59AOLK202608251"
 }

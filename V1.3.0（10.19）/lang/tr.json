@@ -380,7 +380,7 @@
   "t_0379": "Kurulum Talimatı",
   "t_0380": "Gereken Minimum IVI",
   "t_0381": "Notlar",
-  "html_0382": "C65<br/>2023 Versiyonu",
+  "html_0382": "<span class=\"ivi-label\">Yazılım Sürümü: </span>10.0.0.20260928115835.rc9.f7502f.user",
   "t_0383": "SHINE",
   "html_0384": "C65<br/>2024 Versiyonu",
   "t_0385": "SHINE",
@@ -1004,5 +1004,12 @@
   "js_update_logs_close": "Güncelleme Günlükleri ve Geçmiş Sürümler <<",
   "page_title": "Satış Sonrası Kılavuzu",
   "t_1001": "Telefon yükseltme donanım eğitimi:",
-  "t_1002": "Hata ayıklama sayfası yükseltme eğitimi:"
+  "t_1002": "Hata ayıklama sayfası yükseltme eğitimi:",
+  "t_0961": "M57-2026",
+  "html_0376": "<span class=\"ivi-label\">Araç Sistem Sürümü: </span>V2.2",
+  "html_0377": "<span class=\"ivi-label\">Yazılım Sürümü: </span>DFRD_M57O_MPU_V0611_20260923",
+  "html_0378": "<span class=\"ivi-label\">MCU Sürümü: </span>DFRD_M57O_MCU_V00611_20260923",
+  "t_0962": "G59-2026",
+  "html_0381": "<span class=\"ivi-label\">Araç Sistem Sürümü: </span>V4.0.00",
+  "html_0383": "<span class=\"ivi-label\">MCU Sürümü: </span>G59AOLK202608251"
 }
